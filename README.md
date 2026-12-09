@@ -19,39 +19,40 @@ Learning Objectives
 * Understand validation, error handling and middleware.
 * Explore API testing, packaging and deployment practices.
 
-Presentation Outline and Timestamps
+## Presentation Outline and Timestamps
 
-Slide	Topic	Timestamp
-01	Title	00:00
-02	Agenda	00:46
-03	What is Javalin?	01:44
-04	Javalin vs Spring Boot	03:25
-05	Project Setup	05:31
-06	Dependencies (Maven)	06:01
-07	Hello World	07:33
-08	Core Concepts	09:12
-09	Application Architecture	09:43
-10	Request Lifecycle	11:34
-11	Routing and HTTP Methods	13:09
-12	The Context Object	15:06
-13	Handler Types	16:53
-14	Building the REST API	18:17
-15	REST Resource Design	18:57
-16	Model and Service	20:48
-17	CRUD Routes	22:59
-18	JSON with Jackson	25:15
-19	HTTP Status Codes	26:42
-20	Validation and Errors	28:33
-21	Project Structure	30:01
-22	Middleware and Security	31:49
-23	Testing the API	34:10
-24	More Javalin Features	36:34
-25	Packaging and Deployment	38:33
-26	Best Practices and Pitfalls	40:35
-27	Key Takeaways	42:46
-28	References and Thank You	44:16
+| Slide | Topic | Timestamp |
+|---|---|---|
+| 01 | Title | 00:00 |
+| 02 | Agenda | 00:46 |
+| 03 | What is Javalin? | 01:44 |
+| 04 | Javalin vs Spring Boot | 03:25 |
+| 05 | Project Setup | 05:31 |
+| 06 | Dependencies (Maven) | 06:01 |
+| 07 | Hello World | 07:33 |
+| 08 | Core Concepts | 09:12 |
+| 09 | Application Architecture | 09:43 |
+| 10 | Request Lifecycle | 11:34 |
+| 11 | Routing and HTTP Methods | 13:09 |
+| 12 | The Context Object | 15:06 |
+| 13 | Handler Types | 16:53 |
+| 14 | Building the REST API | 18:17 |
+| 15 | REST Resource Design | 18:57 |
+| 16 | Model and Service | 20:48 |
+| 17 | CRUD Routes | 22:59 |
+| 18 | JSON with Jackson | 25:15 |
+| 19 | HTTP Status Codes | 26:42 |
+| 20 | Validation and Errors | 28:33 |
+| 21 | Project Structure | 30:01 |
+| 22 | Middleware and Security | 31:49 |
+| 23 | Testing the API | 34:10 |
+| 24 | More Javalin Features | 36:34 |
+| 25 | Packaging and Deployment | 38:33 |
+| 26 | Best Practices and Pitfalls | 40:35 |
+| 27 | Key Takeaways | 42:46 |
+| 28 | References and Thank You | 44:16 |
 
-Total presentation duration: 45 minutes 52 seconds.
+**Total presentation duration:** 45 minutes 52 seconds.
 
 Individual Contributions
 
